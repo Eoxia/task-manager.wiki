@@ -1,1 +1,0 @@
-Plugin made [Eoxia](https://eoxia.com)
